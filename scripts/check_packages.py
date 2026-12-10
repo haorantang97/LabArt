@@ -51,7 +51,7 @@ def check_skill(root):
     files = inventory(root)
     local_file(root, "SKILL.md")
     local_file(root, "LICENSE")
-    allowed = {"SKILL.md", "LICENSE", "PROTOCOL.md", "STYLES.md", "agents", "assets", "references", "scripts"}
+    allowed = {"SKILL.md", "LICENSE", "VERSION", "PROTOCOL.md", "STYLES.md", "agents", "assets", "references", "scripts"}
     require(all(p.name in allowed for p in root.iterdir()), f"Unexpected skill-root content: {root}")
     check_markdown(root)
     print(f"Skill {root.name}: {len(files)} files; local links stay inside the skill")

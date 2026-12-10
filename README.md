@@ -1,6 +1,6 @@
 # LabArt
 
-Black-pen illustrations, animated pixel art, deadpan watercolor illustrations, graphic identities, and radiographic images. Explore each plugin below.
+Black-pen illustrations, animated pixel art, deadpan watercolor illustrations, graphic identities, radiographic images, and experimental Chinese-ink studies. Explore each plugin below.
 
 ## Antibes Holiday
 
@@ -74,6 +74,21 @@ internal structure. Explore objects, textiles, and living gestures.
 </table>
 
 [Explore X-ray →](docs/x-ray/README.md) · [中文介绍](docs/x-ray/README.zh-CN.md)
+
+## Jie Mo · 解墨 — Experimental
+
+Explore connected black-ink strokes, wet transitions, and rich focal detail.
+Candidate `0.2.0-rc.1` includes a 14-image study with visible limits: camera passages
+partially meet the criteria, while anatomy and cosmic forms still need work.
+
+<table>
+  <tr>
+    <td width="38%"><a href="docs/deconstructive-ink/README.md"><img src="plugins/deconstructive-ink/assets/examples/camera-candidate.png" alt="Partially successful folding-camera ink test"></a></td>
+    <td width="62%"><a href="docs/deconstructive-ink/REPORT.md"><img src="plugins/deconstructive-ink/assets/examples/test-overview.jpg" alt="Fourteen experimental ink images, including unresolved results"></a></td>
+  </tr>
+</table>
+
+[Explore Jie Mo →](docs/deconstructive-ink/README.md) · [中文介绍](docs/deconstructive-ink/README.zh-CN.md) · [Study record](docs/deconstructive-ink/REPORT.md)
 
 ## Marketplace
 

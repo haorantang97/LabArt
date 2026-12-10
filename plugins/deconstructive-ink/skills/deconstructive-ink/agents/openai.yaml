@@ -1,0 +1,4 @@
+interface:
+  display_name: "解墨 · Jie Mo"
+  short_description: "Continuous ink, rich detail and active paper reserve"
+  default_prompt: "用 $deconstructive-ink 创作一幅黑白灰水墨，让笔路连贯、浓淡渗接、焦点细节清楚，并以纸白和疏淡区域形成虚实对比。"

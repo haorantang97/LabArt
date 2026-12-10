@@ -63,6 +63,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Design"
+    },
+    {
+      "name": "deconstructive-ink",
+      "source": {
+        "source": "local",
+        "path": "./plugins/deconstructive-ink"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
     }
   ]
 }

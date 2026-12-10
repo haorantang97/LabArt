@@ -1,0 +1,251 @@
+{
+  "study_date": "2026-09-20",
+  "published_date": "2026-12-10",
+  "version": "0.2.0-rc.1",
+  "status": "experimental candidate; visual criteria not consistently met",
+  "tool": "built-in image_gen.imagegen",
+  "test_design": "Each text prompt was called twice per subject; reference experiments once for two subjects. Seeds and model version were not exposed. No causal or statistical stability claim.",
+  "postprocessing": "none; inspection crops and contact sheet only",
+  "records": [
+    {
+      "id": "round1/anatomy-a",
+      "phase": "round1",
+      "subject": "anatomy",
+      "variant": "a",
+      "file": "tests/round1/anatomy-a.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "854d60feb17fd92a5b3ada9648122d760fcf17c9b479cf26e414124bf178787f",
+      "prompt_file": "tests/round1/anatomy-prompt.txt",
+      "prompt_sha256": "2b19059ae6dc7f07362051100a5919c8c3555b812c1ede744e92ddd2aa6618c4",
+      "review": "未达标",
+      "observation": "肩臂关系清楚，长笔方向连贯；肌束细线密度近似、白色筋膜边界过完整。上端切出画面，范围延伸到手。",
+      "generated_file_id": "exec-9459a30c-2a47-40ef-88d7-b019e06694f8.png"
+    },
+    {
+      "id": "round1/anatomy-b",
+      "phase": "round1",
+      "subject": "anatomy",
+      "variant": "b",
+      "file": "tests/round1/anatomy-b.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "8231be80d01fd48d631698d7fc2e1b369b83fadd586c1ff0844a8e3c920f567a",
+      "prompt_file": "tests/round1/anatomy-prompt.txt",
+      "prompt_sha256": "2b19059ae6dc7f07362051100a5919c8c3555b812c1ede744e92ddd2aa6618c4",
+      "review": "未达标",
+      "observation": "屈肘明确；肌腹像连续排线，主体外轮廓大多闭合。手部超过腕部范围，上端被裁切。",
+      "generated_file_id": "exec-90df53e3-af84-4830-bd50-a027f89a8c65.png"
+    },
+    {
+      "id": "round1/camera-a",
+      "phase": "round1",
+      "subject": "camera",
+      "variant": "a",
+      "file": "tests/round1/camera-a.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "7a28f3e895d6c14974b3024c4108789778ddbd0196e9d00d1e3a26925e86aea4",
+      "prompt_file": "tests/round1/camera-prompt.txt",
+      "prompt_sha256": "e91fc9a6c985d6931dca1ba5dc06b211135ca0e25c190e1a75bb9281d4fd0a4c",
+      "review": "部分符合",
+      "observation": "皮腔、镜头和支架可读，浓墨内有灰层；机身分件仍规整封闭，外围柔边多于内部渗接。",
+      "generated_file_id": "exec-4346f839-51b1-41c3-ace8-6bf27c7f0d01.png"
+    },
+    {
+      "id": "round1/camera-b",
+      "phase": "round1",
+      "subject": "camera",
+      "variant": "b",
+      "file": "tests/round1/camera-b.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "80aac2f8e374475af94b648f066a4deed49978d9a3e6ce9d7333dfe956e13b30",
+      "prompt_file": "tests/round1/camera-prompt.txt",
+      "prompt_sha256": "e91fc9a6c985d6931dca1ba5dc06b211135ca0e25c190e1a75bb9281d4fd0a4c",
+      "review": "部分符合",
+      "observation": "镜头与皮腔笔路完整，细节保留；大面灰墨仍依附机械轮廓，虚实对比有限。",
+      "generated_file_id": "exec-2b0faa40-bb62-44e2-a92e-d48d59501ae1.png"
+    },
+    {
+      "id": "round1/impact-a",
+      "phase": "round1",
+      "subject": "impact",
+      "variant": "a",
+      "file": "tests/round1/impact-a.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "8e8b4c75b24f1b8836dfbb7ed78ac51b30624f6452a14c5e57651cbf0ab76b08",
+      "prompt_file": "tests/round1/impact-prompt.txt",
+      "prompt_sha256": "abb2e738df98f2072d2cd4a6ccf583e1cb1baf9848870671277816c93889ff28",
+      "review": "未达标",
+      "observation": "运动弧线明确，交汇处细密；球面形状过于完整，飞溅与表面斑块分离。",
+      "generated_file_id": "exec-920bd007-dba5-431c-9a47-0db3c482abe5.png"
+    },
+    {
+      "id": "round1/impact-b",
+      "phase": "round1",
+      "subject": "impact",
+      "variant": "b",
+      "file": "tests/round1/impact-b.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "d2e25a80f6b31883d499650b84d97e833e5f8743795115d46b4dc33ebf695918",
+      "prompt_file": "tests/round1/impact-prompt.txt",
+      "prompt_sha256": "abb2e738df98f2072d2cd4a6ccf583e1cb1baf9848870671277816c93889ff28",
+      "review": "未达标",
+      "observation": "喷流远端渐淡，主体易认；球面仍以斑块表现，撞击处缺少墨层互渗。",
+      "generated_file_id": "exec-34f6b9e4-5c2f-43df-9bcc-81875141d0c0.png"
+    },
+    {
+      "id": "round2/anatomy-a",
+      "phase": "round2",
+      "subject": "anatomy",
+      "variant": "a",
+      "file": "tests/round2/anatomy-a.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "dfbcb0c5b76336214542b07499278ddf78f9888699d794b057bf7864f336c169",
+      "prompt_file": "tests/round2/anatomy-prompt.txt",
+      "prompt_sha256": "87c1a12eefdb4643ce1a3c8bb5bbebbed1e0cb2cb3e1ff2cb83c9a476948c879",
+      "review": "未达标",
+      "observation": "局部外围更软，焦点细节仍在；主要肌束依旧是整齐细线，肌肉之间的白边清楚封闭。",
+      "generated_file_id": "exec-a043101a-5be7-41bb-9be7-007413a6c5c6.png"
+    },
+    {
+      "id": "round2/anatomy-b",
+      "phase": "round2",
+      "subject": "anatomy",
+      "variant": "b",
+      "file": "tests/round2/anatomy-b.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "2529a034a9b23b7a7b53f8adbcec639b1e65b56fdf3eedf299445fd6a6a16254",
+      "prompt_file": "tests/round2/anatomy-prompt.txt",
+      "prompt_sha256": "87c1a12eefdb4643ce1a3c8bb5bbebbed1e0cb2cb3e1ff2cb83c9a476948c879",
+      "review": "未达标",
+      "observation": "暗部略有融合，纤维密度仍均匀；右手与上端触边，肩至腕范围未严格守住。",
+      "generated_file_id": "exec-7845019a-9310-49ec-8900-54ed2029c4ef.png"
+    },
+    {
+      "id": "round2/camera-a",
+      "phase": "round2",
+      "subject": "camera",
+      "variant": "a",
+      "file": "tests/round2/camera-a.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "2bf015a068e1c87213023cdef7be57b1c41dceae875de2a90a0f11c15788316d",
+      "prompt_file": "tests/round2/camera-prompt.txt",
+      "prompt_sha256": "9eddf727838a37ae844f2d11f7da40de98b0dd6d57ce935b4607249e360f93a1",
+      "review": "部分符合",
+      "observation": "左侧机身与底部有连续墨层和自然水痕，镜头、皮腔保持清楚；主体结构依然偏规整。",
+      "generated_file_id": "exec-b613b2fb-8ebc-4add-9363-356dfe9949e4.png"
+    },
+    {
+      "id": "round2/camera-b",
+      "phase": "round2",
+      "subject": "camera",
+      "variant": "b",
+      "file": "tests/round2/camera-b.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "b01b1e89ea6e817ebd9f7c8a04ab2095b729de2937d4bc14e664c7ed7b576cdc",
+      "prompt_file": "tests/round2/camera-prompt.txt",
+      "prompt_sha256": "9eddf727838a37ae844f2d11f7da40de98b0dd6d57ce935b4607249e360f93a1",
+      "review": "部分符合",
+      "observation": "浓淡渗接和局部隐没边较明显，关键细节可读；内部部件仍较完整，解构程度不足。",
+      "generated_file_id": "exec-65c442ee-05a5-4e53-9677-ddc00c2be15a.png"
+    },
+    {
+      "id": "round2/impact-a",
+      "phase": "round2",
+      "subject": "impact",
+      "variant": "a",
+      "file": "tests/round2/impact-a.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "a093fe91ab0cec948827afd5da109d58e039f58099185a72fb9d6713fc9c8048",
+      "prompt_file": "tests/round2/impact-prompt.txt",
+      "prompt_sha256": "485e35bff17be81a514817b3dd1dd813a69cdcb568a6bdf507802f9b164a6297",
+      "review": "未达标",
+      "observation": "球体与喷流方向相接，暗部有少量融合；球面斑块和飞溅主导，大行星被裁切。",
+      "generated_file_id": "exec-54a211d4-3cea-4890-9a42-c44cc419b3c5.png"
+    },
+    {
+      "id": "round2/impact-b",
+      "phase": "round2",
+      "subject": "impact",
+      "variant": "b",
+      "file": "tests/round2/impact-b.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "c23a6db9a19300dfc511e1f79e43aece8618b7b78b3991c016c3a8a94583af7b",
+      "prompt_file": "tests/round2/impact-prompt.txt",
+      "prompt_sha256": "485e35bff17be81a514817b3dd1dd813a69cdcb568a6bdf507802f9b164a6297",
+      "review": "未达标",
+      "observation": "喷流内出现灰层连续变化；球体的封闭感与斑块感仍在，左端超出画面。",
+      "generated_file_id": "exec-0fa28ee9-b407-454d-a0ad-749ffbc385eb.png"
+    },
+    {
+      "id": "reference/anatomy-a",
+      "phase": "reference",
+      "subject": "anatomy",
+      "variant": "a",
+      "file": "tests/reference/anatomy-a.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "a2d97eb5e8cf444d3508c6ad317c3330656882ce6510db3332e501c2b84fbe13",
+      "prompt_file": "tests/reference/anatomy-prompt.txt",
+      "prompt_sha256": "9685f8ed04f1aee77e0bd059f9e2582e1bf738cb90d96912e12883c4f4b9567c",
+      "review": "探索，未达标",
+      "observation": "均匀细线减少，轮廓更湿软；浓墨力度降低，部分笔迹仍像叠片。构图改变，手部伸出范围。",
+      "generated_file_id": "exec-5010bd57-2633-4143-a5be-b0248535adb7.png",
+      "reference_file": "../../plugins/deconstructive-ink/skills/deconstructive-ink/assets/calibration/user-accepted-boneless-anatomy.png"
+    },
+    {
+      "id": "reference/impact-a",
+      "phase": "reference",
+      "subject": "impact",
+      "variant": "a",
+      "file": "tests/reference/impact-a.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "c61b16f9d73e64d694b812832e00a0f9f927054d7750764be3141d25b607cb28",
+      "prompt_file": "tests/reference/impact-prompt.txt",
+      "prompt_sha256": "c2345faff1f997b71d4552451d95025821a34555110ba7e6ef46bd06c254658d",
+      "review": "探索，未达标",
+      "observation": "球体边缘更软，未出现人体题材迁移；内部仍斑块化，喷流向两侧展开，整体变淡。",
+      "generated_file_id": "exec-5f16c6fe-9cfa-4fb6-b6a1-48c8d3807042.png",
+      "reference_file": "../../plugins/deconstructive-ink/skills/deconstructive-ink/assets/calibration/user-accepted-boneless-anatomy.png"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "deconstructive-ink",
+  "version": "0.2.0-rc.1",
+  "description": "Experimental monochrome Chinese-ink workflow for connected brush movement, wet ink transitions, and detailed focal areas.",
+  "author": {
+    "name": "Haoran Tang",
+    "url": "https://github.com/haorantang97"
+  },
+  "skills": "./skills/",
+  "homepage": "https://github.com/haorantang97/LabArt/tree/main/docs/deconstructive-ink",
+  "repository": "https://github.com/haorantang97/LabArt",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "chinese-ink",
+    "ink-painting",
+    "image-generation",
+    "experimental"
+  ],
+  "interface": {
+    "displayName": "Jie Mo · 解墨 (Experimental)",
+    "shortDescription": "Connected ink, rich focal detail — experimental candidate",
+    "longDescription": "Explore monochrome ink images with continuous brush movement, interpenetrating ink values, detailed focal areas, and active paper reserve. Candidate 0.2.0-rc.1 includes explicit visual checks; its 14-image study still shows fibrous anatomy and patchy cosmic forms.",
+    "developerName": "Haoran Tang",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "brandColor": "#494B42",
+    "screenshots": [
+      "./assets/examples/camera-candidate.png",
+      "./assets/examples/test-overview.jpg"
+    ],
+    "defaultPrompt": [
+      "用 $deconstructive-ink 画一台折叠皮腔相机，检查笔迹连续性、浓淡渗接与焦点细节。",
+      "Use $deconstructive-ink to explore a monochrome ink image, then inspect connected strokes and wet transitions."
+    ]
+  }
+}

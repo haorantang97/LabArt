@@ -1,5 +1,12 @@
 # Changelog
 
+## deconstructive-ink 0.2.0-rc.1 - 2026-12-10
+
+- Added Jie Mo · 解墨 as an experimental marketplace plugin and standalone Skill.
+- Preserved the candidate rules, two used calibration PNGs, and the 14-image study from 2026-09-20.
+- Added complete English/Chinese introductions, exact prompts, image hashes and known visual limits.
+- Kept research outputs and repository artwork outside the installable packages.
+
 ## x-ray 0.1.0 - 2026-10-30
 
 - Added X-ray: radiographic visual creation with projection, attenuation, polarity,

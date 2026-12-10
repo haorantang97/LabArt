@@ -1,5 +1,14 @@
 # Package validation
 
+## deconstructive-ink 0.2.0-rc.1 — experimental candidate
+
+Added on 2026-12-10 with a 14-file plugin, a ten-file standalone Skill, and two
+declared interface screenshots. All six marketplace sources pass package checks.
+A real local GitHub CLI installation retains the standalone inventory and resources;
+source-tracking frontmatter is added and one leading blank line is normalized.
+The 14-image study stays outside the package and records unresolved visual issues.
+See [Jie Mo publication validation](deconstructive-ink/VALIDATION.md).
+
 ## x-ray 0.1.0 — new plugin
 
 On 2026-10-30, added X-ray with 13 plugin files, an 8-file standalone Skill,
