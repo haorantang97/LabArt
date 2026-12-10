@@ -9,6 +9,11 @@ source-tracking frontmatter is added and one leading blank line is normalized.
 The 14-image study stays outside the package and records unresolved visual issues.
 See [Jie Mo publication validation](deconstructive-ink/VALIDATION.md).
 
+The documented remote exact-path install was also verified against commit
+`20e5c5b737b81c0fc872581862eae8c97f0c6ae9`: ten files, matching resources and
+instruction body, passing package and official Skill validators. The package CI
+passed, and the live introduction and images rendered on GitHub.
+
 ## x-ray 0.1.0 — new plugin
 
 On 2026-10-30, added X-ray with 13 plugin files, an 8-file standalone Skill,

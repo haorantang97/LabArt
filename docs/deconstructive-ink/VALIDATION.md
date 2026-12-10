@@ -40,5 +40,15 @@ explicit limitations. Reference-conditioned generation is exploratory.
 - Existing plugin content is unchanged. The package checker additionally permits
   the standalone Skill's VERSION file.
 
-Remote installation is checked after the default-branch push. No global Skill
-replacement, marketplace installation or client activation is performed by this publication.
+## Published-version verification
+
+On 2026-12-10, GitHub CLI resolved `main` to
+`20e5c5b737b81c0fc872581862eae8c97f0c6ae9` and installed the documented exact path
+into an isolated temporary destination. All ten files were present; resource bytes
+and the instruction body matched the source. Package and official Skill validators
+passed on the actual remote installation.
+
+The [package workflow](https://github.com/haorantang97/LabArt/actions/runs/48484478563)
+passed for that commit. The live GitHub introduction displayed the candidate label,
+hero and image content. No global Skill replacement, marketplace installation or
+client activation was performed by this publication.
